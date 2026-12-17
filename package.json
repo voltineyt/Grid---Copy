@@ -1,0 +1,20 @@
+{
+  "name": "grid-browser",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Grid — a high-voltage, low-bloat desktop browser built with Tauri, Rust and vanilla JavaScript.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 1420 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --port 1420 --strictPort",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.13.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1",
+    "vite": "^8.4.4"
+  }
+}

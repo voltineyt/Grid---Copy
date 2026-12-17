@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>Grid</title>
+  </head>
+  <body>
+    <div id="root">
+      <div id="grid-root" class="app rail-left" data-accent="cyan" data-surface="slate" data-density="standard" data-titlebar="integrated" data-tab-shape="default" data-glass="false" data-rail-pos="left" data-tabstrip="top" data-pulse="true" data-reduce-motion="false">
+        <div id="zen-hotspot" class="zen-hotspot hidden" aria-hidden="true"></div>
+        <header id="titlebar" class="titlebar"></header>
+        <div class="app-body">
+          <aside id="rail" class="rail" aria-label="Busbar"></aside>
+          <button id="rail-hotspot" class="rail-hotspot hidden" type="button" aria-label="Show Busbar"></button>
+          <aside id="drawer" class="drawer hidden" aria-label="Browser panel"></aside>
+          <main class="main-col">
+            <div id="tabstrip" class="tabstrip"></div>
+            <div id="toolbar" class="toolbar"></div>
+            <div id="content-row" class="content-row">
+              <section id="content" class="content-area"></section>
+              <section id="reader" class="reader-stage hidden" aria-label="Reader Mode"></section>
+              <aside id="rail-panel" class="rail-panel hidden"></aside>
+            </div>
+          </main>
+        </div>
+        <div id="overlays"></div>
+        <div id="boot" class="boot-screen">
+          <div class="boot-mark">
+            <div class="boot-word">GRID</div>
+            <div class="boot-sub">Starting workspace</div>
+            <div class="boot-bar"><span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
